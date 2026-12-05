@@ -8,6 +8,7 @@ This file can be re-written at any time.
   <head>
   {% comment %}Loads Shogun Analytics. Removing this will disrupt analytics data collection.{% endcomment %}
   <script type="text/javascript" async src="https://na.shgcdn3.com/pixel-collector.js"></script>
+{% include 'booster-seo' %}
 	<!-- Added by AVADA SEO Suite -->
 	{% include 'avada-seo' %}
 	<!-- /Added by AVADA SEO Suite -->
@@ -35,14 +36,14 @@ This file can be re-written at any time.
         a.appendChild(r);
       })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
     </script>
-    <title>
+    {% comment %}<title>
       {{ page_title }}
       {% if current_tags -%}
         {%- assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags -}}
       {%- endif %}
       {% if current_page != 1 %} &ndash; {{ 'general.meta.page' | t: page: current_page }}{% endif %}
       {% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}
-    </title>
+    </title>{% endcomment %}
     <script
       src="      https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.js"
     ></script>
